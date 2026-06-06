@@ -1,0 +1,11 @@
+# Data
+data/
+*.nii
+*.nii.gz
+
+# Python/Environment
+__pycache__/
+*.pyc
+.env
+.venv
+.DS_Store

@@ -98,6 +98,11 @@ HepatoSeg-SSL/
     ```bash
     python scripts/05_research_graphs.py
     ```
+## Google Colab
+
+Данный проект изначально разрабатывался в среде **Google Colab**. В интерактивном ноутбуке можно ознакомиться с подробными этапами исследования, включая пошаговое выполнение кода и визуализацию результатов в каждой ячейке.
+
+Интерактивная версия проекта доступна по ссылке: [HepatoSeg-SSL на Google Colab](https://colab.research.google.com/drive/1YdD6EH01nR01PW0npJocf3zOBM0Gvbi6?usp=sharing)
 
 ## Результаты
 
